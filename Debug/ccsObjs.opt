@@ -1,0 +1,1 @@
+"./main.obj" "./fs/diskio.obj" "./fs/ff.obj" "./fs/ffsystem.obj" "./fs/ffunicode.obj" "./hal/hal.obj" "./init/clocklib.obj" "./init/init.obj" "./sd_api/sd_api.obj" "../lnk_msp430fr5994.cmd" -llibmpu_init.a -llibmath.a -llibc.a 
